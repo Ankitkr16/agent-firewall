@@ -1,0 +1,6 @@
+{
+  "include": ["backend", "ml"],
+  "extraPaths": ["./backend"],
+  "pythonVersion": "3.12",
+  "reportMissingImports": "warning"
+}

@@ -1,0 +1,78 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "agent-firewall-benchmark",
+  "dataset_size": 74932,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/DivyaKarotra/agent-firewall-benchmark@b5d023135490a8efb30660a50c284cc5ebc68c47/dev.jsonl": {
+      "num_bytes": 52743,
+      "checksum": null
+    },
+    "hf://datasets/DivyaKarotra/agent-firewall-benchmark@b5d023135490a8efb30660a50c284cc5ebc68c47/test.jsonl": {
+      "num_bytes": 16314,
+      "checksum": null
+    },
+    "hf://datasets/DivyaKarotra/agent-firewall-benchmark@b5d023135490a8efb30660a50c284cc5ebc68c47/fresh.jsonl": {
+      "num_bytes": 25069,
+      "checksum": null
+    }
+  },
+  "download_size": 94126,
+  "features": {
+    "id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "label": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "kind": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "tool": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "split": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 169058,
+  "splits": {
+    "dev": {
+      "name": "dev",
+      "num_bytes": 42626,
+      "num_examples": 200,
+      "dataset_name": "agent-firewall-benchmark"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 13007,
+      "num_examples": 65,
+      "dataset_name": "agent-firewall-benchmark"
+    },
+    "fresh": {
+      "name": "fresh",
+      "num_bytes": 19299,
+      "num_examples": 115,
+      "dataset_name": "agent-firewall-benchmark"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

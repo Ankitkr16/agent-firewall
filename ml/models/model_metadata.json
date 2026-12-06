@@ -1,0 +1,20 @@
+{
+  "model_type": "IsolationForest",
+  "artifact": "isolation_forest.joblib",
+  "trained_at": "2026-12-05T18:12:38.089032+00:00",
+  "training_samples": 600,
+  "training_source": "synthetic_baseline_distribution",
+  "n_estimators": 150,
+  "contamination": 0.05,
+  "feature_order": [
+    "session_action_count",
+    "high_risk_ratio",
+    "recent_block_count",
+    "is_high_risk_tool",
+    "is_untrusted_source",
+    "content_length_log",
+    "sanitizer_flag",
+    "goal_tool_mismatch"
+  ],
+  "note": "Trained on controlled synthetic baseline agent sessions; do not claim real production traffic calibration until real telemetry is collected."
+}
